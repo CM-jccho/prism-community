@@ -1,53 +1,89 @@
 {
   "version": 1,
   "generatedBy": "scripts/update_feed.py",
-  "updatedAt": "2026-12-09T11:13:07.696001Z",
-  "updatedAtKst": "2026-12-09 20:13 KST",
+  "updatedAt": "2026-12-10T14:23:59.913216Z",
+  "updatedAtKst": "2026-12-10 23:23 KST",
   "sources": [
     "Hugging Face models (12)",
     "Hugging Face papers (10)",
     "Hugging Face Spaces (12)",
     "GitHub (16)",
-    "Hacker News (8)"
+    "Hacker News (7)"
   ],
   "failedSources": [],
   "count": 80,
   "items": [
     {
-      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
+      "id": "gh-repo:beautifulrem/forge-neo-remi",
       "kind": "tool",
-      "title": "HBAI-Ltd/Toonflow-app",
-      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "title": "beautifulrem/forge-neo-remi",
+      "desc": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
       "source": "GitHub",
       "tags": [
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking",
-        "ai-short-drama"
+        "anima",
+        "anime",
+        "controlnet",
+        "diffusion-models",
+        "fastapi"
       ],
-      "publishedAt": "2026-12-09T10:28:26Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "publishedAt": "2026-12-10T13:37:27Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
-      "id": "gh-repo:f/prompts.chat",
+      "id": "gh-repo:DietrichGebert/ponytail",
       "kind": "prompt",
-      "title": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
+      "title": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
       "tags": [
-        "ai",
-        "artificial-intelligence",
-        "awesome-list",
-        "chatgpt",
-        "chatgpt-prompts"
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin"
       ],
-      "publishedAt": "2026-12-09T09:40:37Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "publishedAt": "2026-12-10T13:30:14Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:Imbad0202/academic-research-skills",
+      "kind": "prompt",
+      "title": "Imbad0202/academic-research-skills",
+      "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "source": "GitHub",
+      "tags": [
+        "academic-pipeline",
+        "academic-writing",
+        "ai-research",
+        "claude",
+        "claude-code"
+      ],
+      "publishedAt": "2026-12-10T11:56:42Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
+      "kind": "tool",
+      "title": "Anil-matcha/Open-Generative-AI",
+      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+      "source": "GitHub",
+      "tags": [
+        "ai-image-generation",
+        "ai-video-generation",
+        "fal-ai-alternative",
+        "generative-ai",
+        "image-to-video"
+      ],
+      "publishedAt": "2026-12-10T11:52:33Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "gh-repo:microsoft/generative-ai-for-beginners",
@@ -63,9 +99,141 @@
         "dall-e",
         "generative-ai"
       ],
-      "publishedAt": "2026-12-09T09:31:14Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "publishedAt": "2026-12-10T10:32:48Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:headroomlabs-ai/headroom",
+      "kind": "prompt",
+      "title": "headroomlabs-ai/headroom",
+      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub",
+      "tags": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression"
+      ],
+      "publishedAt": "2026-12-10T07:26:48Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:f/prompts.chat",
+      "kind": "prompt",
+      "title": "f/prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts"
+      ],
+      "publishedAt": "2026-12-10T07:06:46Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:asgeirtj/system_prompts_leaks",
+      "kind": "prompt",
+      "title": "asgeirtj/system_prompts_leaks",
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot"
+      ],
+      "publishedAt": "2026-12-10T01:42:17Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hn:50829626",
+      "kind": "news",
+      "title": "The Last Boring Slide",
+      "desc": "Hacker News · 85 points · 83 comments",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-09T22:02:28Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
+      "kind": "tool",
+      "title": "promptslab/Awesome-Prompt-Engineering",
+      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
+      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+      "source": "GitHub",
+      "tags": [
+        "chatgpt",
+        "chatgpt-api",
+        "deep-learning",
+        "few-shot-learning",
+        "gpt"
+      ],
+      "publishedAt": "2026-12-09T20:29:47Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hn:50824941",
+      "kind": "news",
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "desc": "Hacker News · 57 points · 54 comments",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-09T16:43:20Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hn:50820868",
+      "kind": "news",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "desc": "Hacker News · 396 points · 236 comments",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-09T10:29:58Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
+      "kind": "tool",
+      "title": "HBAI-Ltd/Toonflow-app",
+      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "source": "GitHub",
+      "tags": [
+        "ai-agents",
+        "ai-comic",
+        "ai-content-creation",
+        "ai-filmmaking",
+        "ai-short-drama"
+      ],
+      "publishedAt": "2026-12-09T10:28:26Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "gh-repo:xhongc/ai_story",
@@ -82,26 +250,8 @@
         "ai-filmmaking"
       ],
       "publishedAt": "2026-12-09T07:57:58Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
-      "kind": "tool",
-      "title": "Anil-matcha/Open-Generative-AI",
-      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "source": "GitHub",
-      "tags": [
-        "ai-image-generation",
-        "ai-video-generation",
-        "fal-ai-alternative",
-        "generative-ai",
-        "image-to-video"
-      ],
-      "publishedAt": "2026-12-09T07:56:19Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "gh-repo:github/awesome-copilot",
@@ -122,54 +272,18 @@
       "lastSeenAt": "2026-12-09T11:13:07.696001Z"
     },
     {
-      "id": "gh-repo:headroomlabs-ai/headroom",
-      "kind": "prompt",
-      "title": "headroomlabs-ai/headroom",
-      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "source": "GitHub",
-      "tags": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression"
-      ],
-      "publishedAt": "2026-12-09T03:52:55Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
       "id": "hn:50816789",
       "kind": "news",
       "title": "AI made me quit my developer career",
-      "desc": "Hacker News · 86 points · 106 comments",
+      "desc": "Hacker News · 116 points · 138 comments",
       "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-09T00:33:18Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "gh-repo:Imbad0202/academic-research-skills",
-      "kind": "prompt",
-      "title": "Imbad0202/academic-research-skills",
-      "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-      "url": "https://github.com/Imbad0202/academic-research-skills",
-      "source": "GitHub",
-      "tags": [
-        "academic-pipeline",
-        "academic-writing",
-        "ai-research",
-        "claude",
-        "claude-code"
-      ],
-      "publishedAt": "2026-12-09T00:09:29Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "gh-repo:JuliusBrussee/caveman",
@@ -186,40 +300,82 @@
         "claude-code"
       ],
       "publishedAt": "2026-12-08T21:35:11Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.15426",
+      "kind": "news",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "desc": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising…",
+      "url": "https://huggingface.co/papers/2612.15426",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.15336",
+      "kind": "news",
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "desc": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and…",
+      "url": "https://huggingface.co/papers/2612.15336",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.14592",
+      "kind": "news",
+      "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+      "desc": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requi…",
+      "url": "https://huggingface.co/papers/2612.14592",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.14481",
+      "kind": "news",
+      "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "desc": "Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with…",
+      "url": "https://huggingface.co/papers/2612.14481",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50812735",
       "kind": "news",
       "title": "A.I. may threaten vital tool for digital security, NSA fears",
-      "desc": "Hacker News · 54 points · 76 comments",
+      "desc": "Hacker News · 58 points · 81 comments",
       "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-08T18:55:56Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "gh-repo:beautifulrem/forge-neo-remi",
-      "kind": "tool",
-      "title": "beautifulrem/forge-neo-remi",
-      "desc": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
-      "url": "https://github.com/beautifulrem/forge-neo-remi",
-      "source": "GitHub",
-      "tags": [
-        "anima",
-        "anime",
-        "controlnet",
-        "diffusion-models",
-        "fastapi"
-      ],
-      "publishedAt": "2026-12-08T18:52:39Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50812260",
@@ -232,24 +388,6 @@
         "news"
       ],
       "publishedAt": "2026-12-08T18:25:27Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
-      "kind": "tool",
-      "title": "promptslab/Awesome-Prompt-Engineering",
-      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
-      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
-      "source": "GitHub",
-      "tags": [
-        "chatgpt",
-        "chatgpt-api",
-        "deep-learning",
-        "few-shot-learning",
-        "gpt"
-      ],
-      "publishedAt": "2026-12-08T18:00:18Z",
       "firstSeenAt": "2026-12-09T11:13:07.696001Z",
       "lastSeenAt": "2026-12-09T11:13:07.696001Z"
     },
@@ -268,22 +406,22 @@
         "prompt-engineering"
       ],
       "publishedAt": "2026-12-08T15:23:43Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50807502",
       "kind": "news",
       "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "desc": "Hacker News · 42 points · 24 comments",
+      "desc": "Hacker News · 53 points · 34 comments",
       "url": "https://github.com/riseandignite/minimail",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-08T12:47:36Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50805617",
@@ -300,18 +438,67 @@
       "lastSeenAt": "2026-12-08T10:53:38.185809Z"
     },
     {
+      "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "desc": "Hugging Face · likes 553 · downloads 2,847 · text-generation",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "source": "Hugging Face",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nanbeige",
+        "text-generation",
+        "llm",
+        "agent"
+      ],
+      "publishedAt": "2026-12-08T01:40:01Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
       "id": "hn:50802424",
       "kind": "news",
       "title": "Beyond the Theorem Economy",
-      "desc": "Hacker News · 118 points · 42 comments",
+      "desc": "Hacker News · 123 points · 45 comments",
       "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-07T23:56:19Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.13810",
+      "kind": "news",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "desc": "Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterru…",
+      "url": "https://huggingface.co/papers/2612.13810",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.13801",
+      "kind": "news",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "desc": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier score…",
+      "url": "https://huggingface.co/papers/2612.13801",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-paper:2612.13564",
@@ -401,24 +588,6 @@
       "lastSeenAt": "2026-12-08T10:53:38.185809Z"
     },
     {
-      "id": "gh-repo:asgeirtj/system_prompts_leaks",
-      "kind": "prompt",
-      "title": "asgeirtj/system_prompts_leaks",
-      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "ai-prompts",
-        "anthropic",
-        "chatbot"
-      ],
-      "publishedAt": "2026-12-07T05:37:03Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
       "id": "hn:50788570",
       "kind": "news",
       "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
@@ -491,6 +660,21 @@
       "publishedAt": "2026-12-06T19:00:00Z",
       "firstSeenAt": "2026-12-08T10:53:38.185809Z",
       "lastSeenAt": "2026-12-08T10:53:38.185809Z"
+    },
+    {
+      "id": "hf-paper:2612.11425",
+      "kind": "news",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "desc": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executabl…",
+      "url": "https://huggingface.co/papers/2612.11425",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-06T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-paper:2612.11322",
@@ -597,8 +781,8 @@
         "education"
       ],
       "publishedAt": "2026-12-05T23:19:25Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-paper:2612.09775",
@@ -616,10 +800,40 @@
       "lastSeenAt": "2026-12-08T10:53:38.185809Z"
     },
     {
+      "id": "hf-paper:2612.09588",
+      "kind": "news",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "desc": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks…",
+      "url": "https://huggingface.co/papers/2612.09588",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-05T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-paper:2612.09279",
+      "kind": "news",
+      "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "desc": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the…",
+      "url": "https://huggingface.co/papers/2612.09279",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-05T19:00:00Z",
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
       "id": "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "kind": "model",
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "desc": "Hugging Face · likes 1,147 · downloads 951,905 · image-text-to-text",
+      "desc": "Hugging Face · likes 1,360 · downloads 2,238,683 · image-text-to-text",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "tags": [
@@ -632,8 +846,8 @@
         "ist-daslab"
       ],
       "publishedAt": "2026-12-05T18:27:15Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50774533",
@@ -710,7 +924,7 @@
       "id": "hf-model:CohereLabs/cohere-transcribe-2.0",
       "kind": "model",
       "title": "CohereLabs/cohere-transcribe-2.0",
-      "desc": "Hugging Face · likes 567 · downloads 3,334 · automatic-speech-recognition",
+      "desc": "Hugging Face · likes 728 · downloads 15,019 · automatic-speech-recognition",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face",
       "tags": [
@@ -722,8 +936,8 @@
         "hf-asr-leaderboard"
       ],
       "publishedAt": "2026-12-04T16:26:20Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50760716",
@@ -804,7 +1018,7 @@
       "id": "hf-model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "kind": "model",
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "desc": "Hugging Face · likes 1,872 · downloads 5,282,855 · image-text-to-text",
+      "desc": "Hugging Face · likes 2,256 · downloads 6,120,465 · image-text-to-text",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "source": "Hugging Face",
       "tags": [
@@ -817,8 +1031,8 @@
         "abliteration"
       ],
       "publishedAt": "2026-12-04T06:23:33Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-model:orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
@@ -982,7 +1196,7 @@
       "id": "hf-space:CohereLabs/cohere-transcribe-2.0",
       "kind": "art",
       "title": "CohereLabs/cohere-transcribe-2.0",
-      "desc": "Hugging Face Space · gradio demo · likes 90",
+      "desc": "Hugging Face Space · gradio demo · likes 119",
       "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face Spaces",
       "tags": [
@@ -990,8 +1204,8 @@
         "gradio"
       ],
       "publishedAt": "2026-12-03T15:54:58Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hn:50742477",
@@ -1011,7 +1225,7 @@
       "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
       "kind": "model",
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
-      "desc": "Hugging Face · likes 2,829 · downloads 19,657,794 · image-text-to-text",
+      "desc": "Hugging Face · likes 3,114 · downloads 22,053,345 · image-text-to-text",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face",
       "tags": [
@@ -1023,14 +1237,14 @@
         "base_model:Qwen/Qwen4-35B-A3B"
       ],
       "publishedAt": "2026-12-03T04:11:31Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-model:Qwen/Qwen4-35B-A3B-FP8",
       "kind": "model",
       "title": "Qwen/Qwen4-35B-A3B-FP8",
-      "desc": "Hugging Face · likes 604 · downloads 62,978 · image-text-to-text",
+      "desc": "Hugging Face · likes 875 · downloads 156,790 · image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "source": "Hugging Face",
       "tags": [
@@ -1042,14 +1256,14 @@
         "base_model:quantized:Qwen/Qwen4-35B-A3B"
       ],
       "publishedAt": "2026-12-03T02:46:44Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
       "id": "hf-model:Qwen/Qwen4-35B-A3B",
       "kind": "model",
       "title": "Qwen/Qwen4-35B-A3B",
-      "desc": "Hugging Face · likes 7,236 · downloads 185,717 · image-text-to-text",
+      "desc": "Hugging Face · likes 7,748 · downloads 214,555 · image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face",
       "tags": [
@@ -1061,218 +1275,8 @@
         "eval-results"
       ],
       "publishedAt": "2026-12-03T02:45:46Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "hn:50738805",
-      "kind": "news",
-      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-      "desc": "Hacker News · 51 points · 22 comments",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-03T00:23:12Z",
-      "firstSeenAt": "2026-12-04T01:01:26.541502Z",
-      "lastSeenAt": "2026-12-04T01:01:26.541502Z"
-    },
-    {
-      "id": "hf-paper:2612.06486",
-      "kind": "news",
-      "title": "MemCWM: Memory for Revisits in Code World Models",
-      "desc": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes. Structure persists in the code, but appearance exists only in the…",
-      "url": "https://huggingface.co/papers/2612.06486",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-08T10:53:38.185809Z",
-      "lastSeenAt": "2026-12-08T10:53:38.185809Z"
-    },
-    {
-      "id": "hf-paper:2612.06392",
-      "kind": "news",
-      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-      "desc": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on…",
-      "url": "https://huggingface.co/papers/2612.06392",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hf-paper:2612.06280",
-      "kind": "news",
-      "title": "IPE: Inverse Physics Engine for Video",
-      "desc": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a si…",
-      "url": "https://huggingface.co/papers/2612.06280",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-06T07:26:06.207922Z",
-      "lastSeenAt": "2026-12-06T07:26:06.207922Z"
-    },
-    {
-      "id": "hf-paper:2612.06207",
-      "kind": "news",
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "desc": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alte…",
-      "url": "https://huggingface.co/papers/2612.06207",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-06T07:26:06.207922Z",
-      "lastSeenAt": "2026-12-06T07:26:06.207922Z"
-    },
-    {
-      "id": "hf-paper:2612.05610",
-      "kind": "news",
-      "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
-      "desc": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spat…",
-      "url": "https://huggingface.co/papers/2612.05610",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hf-paper:2612.05000",
-      "kind": "news",
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "desc": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require…",
-      "url": "https://huggingface.co/papers/2612.05000",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hf-paper:2612.04936",
-      "kind": "news",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "desc": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate i…",
-      "url": "https://huggingface.co/papers/2612.04936",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-06T07:26:06.207922Z",
-      "lastSeenAt": "2026-12-06T07:26:06.207922Z"
-    },
-    {
-      "id": "hf-paper:2612.04874",
-      "kind": "news",
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "desc": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without comple…",
-      "url": "https://huggingface.co/papers/2612.04874",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "firstSeenAt": "2026-12-06T07:26:06.207922Z",
-      "lastSeenAt": "2026-12-06T07:26:06.207922Z"
-    },
-    {
-      "id": "hn:50733442",
-      "kind": "news",
-      "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-      "desc": "Hacker News · 48 points · 16 comments",
-      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-02T18:33:38Z",
-      "firstSeenAt": "2026-12-05T07:38:21.900285Z",
-      "lastSeenAt": "2026-12-05T07:38:21.900285Z"
-    },
-    {
-      "id": "hn:50731275",
-      "kind": "news",
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "desc": "Hacker News · 48 points · 3 comments",
-      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-02T16:23:29Z",
-      "firstSeenAt": "2026-12-04T01:01:26.541502Z",
-      "lastSeenAt": "2026-12-04T01:01:26.541502Z"
-    },
-    {
-      "id": "hn:50727922",
-      "kind": "news",
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "desc": "Hacker News · 325 points · 260 comments",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-02T11:52:13Z",
-      "firstSeenAt": "2026-12-02T21:29:56.242972Z",
-      "lastSeenAt": "2026-12-02T21:29:56.242972Z"
-    },
-    {
-      "id": "hf-model:GensPI/Vidu-S3",
-      "kind": "model",
-      "title": "GensPI/Vidu-S3",
-      "desc": "Hugging Face · likes 382 · downloads 0 · image-to-video",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "source": "Hugging Face",
-      "tags": [
-        "image-to-video",
-        "pytorch",
-        "safetensors",
-        "avatar",
-        "video-editing",
-        "video-to-video",
-        "audio-to-video"
-      ],
-      "publishedAt": "2026-12-02T06:08:10Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "hn:50724017",
-      "kind": "news",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "desc": "Hacker News · 463 points · 201 comments",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-02T01:56:11Z",
-      "firstSeenAt": "2026-12-04T01:01:26.541502Z",
-      "lastSeenAt": "2026-12-04T01:01:26.541502Z"
+      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
+      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     }
   ]
 }
