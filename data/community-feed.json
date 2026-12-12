@@ -1,8 +1,8 @@
 {
   "version": 1,
   "generatedBy": "scripts/update_feed.py",
-  "updatedAt": "2026-12-11T14:57:57.693926Z",
-  "updatedAtKst": "2026-12-11 23:57 KST",
+  "updatedAt": "2026-12-12T14:44:42.331761Z",
+  "updatedAtKst": "2026-12-12 23:44 KST",
   "sources": [
     "Hugging Face models (12)",
     "Hugging Face papers (10)",
@@ -14,94 +14,22 @@
   "count": 80,
   "items": [
     {
-      "id": "gh-repo:scenario-labs/blender-plugin",
+      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
       "kind": "tool",
-      "title": "scenario-labs/blender-plugin",
-      "desc": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
-      "url": "https://github.com/scenario-labs/blender-plugin",
+      "title": "HBAI-Ltd/Toonflow-app",
+      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
       "source": "GitHub",
       "tags": [
-        "3d-models",
-        "agentic-ai",
         "ai-agents",
-        "ai-art",
-        "blender"
+        "ai-comic",
+        "ai-content-creation",
+        "ai-filmmaking",
+        "ai-short-drama"
       ],
-      "publishedAt": "2026-12-11T14:57:56Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:asgeirtj/system_prompts_leaks",
-      "kind": "prompt",
-      "title": "asgeirtj/system_prompts_leaks",
-      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "ai-prompts",
-        "anthropic",
-        "chatbot"
-      ],
-      "publishedAt": "2026-12-11T14:55:52Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:microsoft/generative-ai-for-beginners",
-      "kind": "prompt",
-      "title": "microsoft/generative-ai-for-beginners",
-      "desc": "21 Lessons, Get Started Building with Generative AI",
-      "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "azure",
-        "chatgpt",
-        "dall-e",
-        "generative-ai"
-      ],
-      "publishedAt": "2026-12-11T14:49:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:FurkanGozukara/Stable-Diffusion",
-      "kind": "tool",
-      "title": "FurkanGozukara/Stable-Diffusion",
-      "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Course…",
-      "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
-      "source": "GitHub",
-      "tags": [
-        "ai-art",
-        "coding",
-        "deepfake-generation",
-        "dreambooth",
-        "education"
-      ],
-      "publishedAt": "2026-12-11T14:39:46Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:f/prompts.chat",
-      "kind": "prompt",
-      "title": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "artificial-intelligence",
-        "awesome-list",
-        "chatgpt",
-        "chatgpt-prompts"
-      ],
-      "publishedAt": "2026-12-11T13:47:33Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "publishedAt": "2026-12-12T08:26:37Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "gh-repo:Imbad0202/academic-research-skills",
@@ -117,9 +45,63 @@
         "claude",
         "claude-code"
       ],
-      "publishedAt": "2026-12-11T09:57:33Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "publishedAt": "2026-12-12T08:08:07Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:microsoft/generative-ai-for-beginners",
+      "kind": "prompt",
+      "title": "microsoft/generative-ai-for-beginners",
+      "desc": "21 Lessons, Get Started Building with Generative AI",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "azure",
+        "chatgpt",
+        "dall-e",
+        "generative-ai"
+      ],
+      "publishedAt": "2026-12-12T07:47:11Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:f/prompts.chat",
+      "kind": "prompt",
+      "title": "f/prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts"
+      ],
+      "publishedAt": "2026-12-12T07:00:13Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:DietrichGebert/ponytail",
+      "kind": "prompt",
+      "title": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "publishedAt": "2026-12-12T04:18:38Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "gh-repo:headroomlabs-ai/headroom",
@@ -135,23 +117,141 @@
         "claude-code",
         "compression"
       ],
-      "publishedAt": "2026-12-11T07:08:50Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "publishedAt": "2026-12-12T03:59:03Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:FurkanGozukara/Stable-Diffusion",
+      "kind": "tool",
+      "title": "FurkanGozukara/Stable-Diffusion",
+      "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Course…",
+      "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+      "source": "GitHub",
+      "tags": [
+        "ai-art",
+        "coding",
+        "deepfake-generation",
+        "dreambooth",
+        "education"
+      ],
+      "publishedAt": "2026-12-12T03:01:57Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "hn:50861666",
+      "kind": "news",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "desc": "Hacker News · 86 points · 29 comments",
+      "url": "https://eraofai.org/",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-12T01:34:36Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
+      "kind": "tool",
+      "title": "promptslab/Awesome-Prompt-Engineering",
+      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
+      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+      "source": "GitHub",
+      "tags": [
+        "chatgpt",
+        "chatgpt-api",
+        "deep-learning",
+        "few-shot-learning",
+        "gpt"
+      ],
+      "publishedAt": "2026-12-11T23:10:53Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "hn:50859326",
+      "kind": "news",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "desc": "Hacker News · 458 points · 211 comments",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:asgeirtj/system_prompts_leaks",
+      "kind": "prompt",
+      "title": "asgeirtj/system_prompts_leaks",
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot"
+      ],
+      "publishedAt": "2026-12-11T20:38:11Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:scenario-labs/blender-plugin",
+      "kind": "tool",
+      "title": "scenario-labs/blender-plugin",
+      "desc": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "source": "GitHub",
+      "tags": [
+        "3d-models",
+        "agentic-ai",
+        "ai-agents",
+        "ai-art",
+        "blender"
+      ],
+      "publishedAt": "2026-12-11T19:06:59Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
+      "kind": "tool",
+      "title": "Anil-matcha/Open-Generative-AI",
+      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+      "source": "GitHub",
+      "tags": [
+        "ai-image-generation",
+        "ai-video-generation",
+        "fal-ai-alternative",
+        "generative-ai",
+        "image-to-video"
+      ],
+      "publishedAt": "2026-12-11T15:19:41Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50849320",
       "kind": "news",
-      "title": "How to Make Real Pixel Art Games with AI",
-      "desc": "Hacker News · 216 points · 118 comments",
+      "title": "How to make real pixel art games with AI",
+      "desc": "Hacker News · 243 points · 166 comments",
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-11T06:19:26Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "gh-repo:beautifulrem/forge-neo-remi",
@@ -168,104 +268,65 @@
         "fastapi"
       ],
       "publishedAt": "2026-12-11T01:44:06Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:DietrichGebert/ponytail",
-      "kind": "prompt",
-      "title": "DietrichGebert/ponytail",
-      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "source": "GitHub",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin"
-      ],
-      "publishedAt": "2026-12-11T01:04:04Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50846892",
       "kind": "news",
       "title": "Artex: AI autonomous penetration testing system",
-      "desc": "Hacker News · 180 points · 66 comments",
+      "desc": "Hacker News · 208 points · 77 comments",
       "url": "https://github.com/BaaRai/ARTEX",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-11T00:31:36Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
-      "kind": "tool",
-      "title": "promptslab/Awesome-Prompt-Engineering",
-      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
-      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
-      "source": "GitHub",
-      "tags": [
-        "chatgpt",
-        "chatgpt-api",
-        "deep-learning",
-        "few-shot-learning",
-        "gpt"
-      ],
-      "publishedAt": "2026-12-10T22:18:57Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50843712",
       "kind": "news",
       "title": "GitLab pushes a prompt injection to every instance",
-      "desc": "Hacker News · 708 points · 384 comments",
+      "desc": "Hacker News · 777 points · 407 comments",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-10T20:13:06Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "hf-space:ukisai/swift-qwen4-35b-countdown",
+      "kind": "art",
+      "title": "ukisai/swift-qwen4-35b-countdown",
+      "desc": "Hugging Face Space · static demo · likes 50",
+      "url": "https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown",
+      "source": "Hugging Face Spaces",
+      "tags": [
+        "space",
+        "static"
+      ],
+      "publishedAt": "2026-12-10T17:44:57Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50840628",
       "kind": "news",
       "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "desc": "Hacker News · 78 points · 41 comments",
+      "desc": "Hacker News · 81 points · 46 comments",
       "url": "https://news.ycombinator.com/item?id=50840628",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-10T16:47:56Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
-      "kind": "tool",
-      "title": "Anil-matcha/Open-Generative-AI",
-      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "source": "GitHub",
-      "tags": [
-        "ai-image-generation",
-        "ai-video-generation",
-        "fal-ai-alternative",
-        "generative-ai",
-        "image-to-video"
-      ],
-      "publishedAt": "2026-12-10T11:52:33Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50829626",
@@ -278,8 +339,23 @@
         "news"
       ],
       "publishedAt": "2026-12-09T22:02:28Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
+      "id": "hf-paper:2612.17284",
+      "kind": "news",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "desc": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal t…",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.17132",
@@ -308,8 +384,8 @@
         "research"
       ],
       "publishedAt": "2026-12-09T19:00:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.16508",
@@ -323,8 +399,8 @@
         "research"
       ],
       "publishedAt": "2026-12-09T19:00:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.16400",
@@ -338,8 +414,8 @@
         "research"
       ],
       "publishedAt": "2026-12-09T19:00:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.16118",
@@ -368,22 +444,22 @@
         "research"
       ],
       "publishedAt": "2026-12-09T19:00:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50824941",
       "kind": "news",
       "title": "AI's water use is colossal – scientists are now revealing just how big",
-      "desc": "Hacker News · 57 points · 54 comments",
+      "desc": "Hacker News · 59 points · 57 comments",
       "url": "https://www.nature.com/articles/d41586-026-04017-8",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-09T16:43:20Z",
-      "firstSeenAt": "2026-12-10T14:23:59.913216Z",
-      "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50820868",
@@ -396,24 +472,6 @@
         "news"
       ],
       "publishedAt": "2026-12-09T10:29:58Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
-      "kind": "tool",
-      "title": "HBAI-Ltd/Toonflow-app",
-      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-      "source": "GitHub",
-      "tags": [
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking",
-        "ai-short-drama"
-      ],
-      "publishedAt": "2026-12-09T10:28:26Z",
       "firstSeenAt": "2026-12-11T14:57:57.693926Z",
       "lastSeenAt": "2026-12-11T14:57:57.693926Z"
     },
@@ -432,8 +490,8 @@
         "ai-filmmaking"
       ],
       "publishedAt": "2026-12-09T07:57:58Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "gh-repo:github/awesome-copilot",
@@ -482,8 +540,8 @@
         "claude-code"
       ],
       "publishedAt": "2026-12-08T21:35:11Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.15426",
@@ -561,6 +619,21 @@
       "lastSeenAt": "2026-12-10T14:23:59.913216Z"
     },
     {
+      "id": "hf-paper:2612.14114",
+      "kind": "news",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "desc": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over…",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
       "id": "hf-paper:2609.38492",
       "kind": "news",
       "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
@@ -618,8 +691,8 @@
         "prompt-engineering"
       ],
       "publishedAt": "2026-12-08T15:23:43Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50807502",
@@ -653,7 +726,7 @@
       "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
       "kind": "model",
       "title": "Nanbeige/Nanbeige4.3-3B",
-      "desc": "Hugging Face · likes 686 · downloads 5,992 · text-generation",
+      "desc": "Hugging Face · likes 1,178 · downloads 8,899 · text-generation",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "source": "Hugging Face",
       "tags": [
@@ -665,8 +738,8 @@
         "agent"
       ],
       "publishedAt": "2026-12-08T01:40:01Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50802424",
@@ -681,6 +754,21 @@
       "publishedAt": "2026-12-07T23:56:19Z",
       "firstSeenAt": "2026-12-10T14:23:59.913216Z",
       "lastSeenAt": "2026-12-10T14:23:59.913216Z"
+    },
+    {
+      "id": "hf-space:alesha-pro/moe-blogpost-ru",
+      "kind": "art",
+      "title": "alesha-pro/moe-blogpost-ru",
+      "desc": "Hugging Face Space · static demo · likes 97",
+      "url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru",
+      "source": "Hugging Face Spaces",
+      "tags": [
+        "space",
+        "static"
+      ],
+      "publishedAt": "2026-12-07T19:06:22Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.13810",
@@ -769,8 +857,8 @@
         "research"
       ],
       "publishedAt": "2026-12-07T19:00:00Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hf-paper:2612.07307",
@@ -802,6 +890,21 @@
       "lastSeenAt": "2026-12-09T11:13:07.696001Z"
     },
     {
+      "id": "hf-space:ideogram-ai/ideogram-4.6",
+      "kind": "art",
+      "title": "ideogram-ai/ideogram-4.6",
+      "desc": "Hugging Face Space · gradio demo · likes 51",
+      "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+      "source": "Hugging Face Spaces",
+      "tags": [
+        "space",
+        "gradio"
+      ],
+      "publishedAt": "2026-12-07T18:46:00Z",
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
+    },
+    {
       "id": "hn:50797973",
       "kind": "news",
       "title": "Ask HN: Is learning a waste of time?",
@@ -819,7 +922,7 @@
       "id": "hf-model:ideogram-ai/Ideogram-4.6-dev-Comfy",
       "kind": "model",
       "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "desc": "Hugging Face · likes 517 · downloads 116,145 · image-to-image",
+      "desc": "Hugging Face · likes 674 · downloads 226,219 · image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "source": "Hugging Face",
       "tags": [
@@ -831,8 +934,8 @@
         "text-to-image"
       ],
       "publishedAt": "2026-12-07T17:02:52Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50796504",
@@ -1076,7 +1179,7 @@
       "id": "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "kind": "model",
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "desc": "Hugging Face · likes 1,610 · downloads 2,793,716 · image-text-to-text",
+      "desc": "Hugging Face · likes 1,867 · downloads 3,618,347 · image-text-to-text",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "tags": [
@@ -1089,8 +1192,8 @@
         "ist-daslab"
       ],
       "publishedAt": "2026-12-05T18:27:15Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     },
     {
       "id": "hn:50774533",
@@ -1135,127 +1238,19 @@
       "lastSeenAt": "2026-12-07T07:59:33.555898Z"
     },
     {
-      "id": "hf-paper:2612.08803",
+      "id": "hf-paper:2612.09231",
       "kind": "news",
-      "title": "Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision",
-      "desc": "ML-DSA-44 implementations can write a candidate signature to a caller-visible buffer before local verification finishes. We compare direct publication, private staging and key-bound masked…",
-      "url": "https://huggingface.co/papers/2612.08803",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "desc": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and ac…",
+      "url": "https://huggingface.co/papers/2612.09231",
       "source": "HF Daily Papers",
       "tags": [
         "paper",
         "research"
       ],
       "publishedAt": "2026-12-04T19:00:00Z",
-      "firstSeenAt": "2026-12-08T10:53:38.185809Z",
-      "lastSeenAt": "2026-12-08T10:53:38.185809Z"
-    },
-    {
-      "id": "hn:50763084",
-      "kind": "news",
-      "title": "The spectrum between coding and vibe coding",
-      "desc": "Hacker News · 238 points · 137 comments",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-04T16:33:53Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hf-model:CohereLabs/cohere-transcribe-2.0",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0",
-      "desc": "Hugging Face · likes 816 · downloads 18,559 · automatic-speech-recognition",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "source": "Hugging Face",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "cohere_asr_v2",
-        "automatic-speech-recognition",
-        "audio",
-        "hf-asr-leaderboard"
-      ],
-      "publishedAt": "2026-12-04T16:26:20Z",
-      "firstSeenAt": "2026-12-11T14:57:57.693926Z",
-      "lastSeenAt": "2026-12-11T14:57:57.693926Z"
-    },
-    {
-      "id": "hn:50760716",
-      "kind": "news",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "desc": "Hacker News · 272 points · 152 comments",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-04T13:52:04Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hn:50760079",
-      "kind": "news",
-      "title": "Ask HN: What non-AI products are you working on?",
-      "desc": "Hacker News · 88 points · 112 comments",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-04T12:52:27Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hn:50759372",
-      "kind": "news",
-      "title": "OpenAI trails internal targets in year-end push to increase revenue",
-      "desc": "Hacker News · 62 points · 67 comments",
-      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-04T11:26:34Z",
-      "firstSeenAt": "2026-12-07T07:59:33.555898Z",
-      "lastSeenAt": "2026-12-07T07:59:33.555898Z"
-    },
-    {
-      "id": "hf-model:black-forest-labs/flung-8b",
-      "kind": "model",
-      "title": "black-forest-labs/flung-8b",
-      "desc": "Hugging Face · likes 427 · downloads 3,656 · text-generation",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "source": "Hugging Face",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "flung",
-        "feature-extraction",
-        "language-flow",
-        "text-generation"
-      ],
-      "publishedAt": "2026-12-04T09:17:50Z",
-      "firstSeenAt": "2026-12-09T11:13:07.696001Z",
-      "lastSeenAt": "2026-12-09T11:13:07.696001Z"
-    },
-    {
-      "id": "hn:50757517",
-      "kind": "news",
-      "title": "Intellectual Debt After Generative AI",
-      "desc": "Hacker News · 699 points · 477 comments",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-04T07:24:44Z",
-      "firstSeenAt": "2026-12-06T07:26:06.207922Z",
-      "lastSeenAt": "2026-12-06T07:26:06.207922Z"
+      "firstSeenAt": "2026-12-12T14:44:42.331761Z",
+      "lastSeenAt": "2026-12-12T14:44:42.331761Z"
     }
   ]
 }
