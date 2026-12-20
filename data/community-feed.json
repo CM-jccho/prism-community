@@ -1,18 +1,54 @@
 {
   "version": 1,
   "generatedBy": "scripts/update_feed.py",
-  "updatedAt": "2026-12-19T05:03:33.910016Z",
-  "updatedAtKst": "2026-12-19 14:03 KST",
+  "updatedAt": "2026-12-20T04:53:56.376890Z",
+  "updatedAtKst": "2026-12-20 13:53 KST",
   "sources": [
     "Hugging Face models (12)",
     "Hugging Face papers (10)",
     "Hugging Face Spaces (12)",
     "GitHub (16)",
-    "Hacker News (10)"
+    "Hacker News (9)"
   ],
   "failedSources": [],
   "count": 80,
   "items": [
+    {
+      "id": "gh-repo:asgeirtj/system_prompts_leaks",
+      "kind": "prompt",
+      "title": "asgeirtj/system_prompts_leaks",
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot"
+      ],
+      "publishedAt": "2026-12-20T04:53:42Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:FurkanGozukara/Stable-Diffusion",
+      "kind": "tool",
+      "title": "FurkanGozukara/Stable-Diffusion",
+      "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Course…",
+      "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+      "source": "GitHub",
+      "tags": [
+        "ai-art",
+        "coding",
+        "deepfake-generation",
+        "dreambooth",
+        "education"
+      ],
+      "publishedAt": "2026-12-20T03:37:23Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
     {
       "id": "gh-repo:microsoft/generative-ai-for-beginners",
       "kind": "prompt",
@@ -27,9 +63,9 @@
         "dall-e",
         "generative-ai"
       ],
-      "publishedAt": "2026-12-19T04:52:29Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "publishedAt": "2026-12-20T03:28:24Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "gh-repo:Imbad0202/academic-research-skills",
@@ -45,9 +81,27 @@
         "claude",
         "claude-code"
       ],
-      "publishedAt": "2026-12-19T04:30:53Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "publishedAt": "2026-12-20T01:53:34Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:blader/humanizer",
+      "kind": "prompt",
+      "title": "blader/humanizer",
+      "desc": "Agent skill that removes signs of AI-generated writing from text",
+      "url": "https://github.com/blader/humanizer",
+      "source": "GitHub",
+      "tags": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude"
+      ],
+      "publishedAt": "2026-12-19T23:47:48Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "gh-repo:headroomlabs-ai/headroom",
@@ -63,9 +117,109 @@
         "claude-code",
         "compression"
       ],
-      "publishedAt": "2026-12-19T03:47:25Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "publishedAt": "2026-12-19T23:30:58Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "hn:50969502",
+      "kind": "news",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "desc": "Hacker News · 61 points · 18 comments",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-19T20:04:52Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
+      "kind": "tool",
+      "title": "HBAI-Ltd/Toonflow-app",
+      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "source": "GitHub",
+      "tags": [
+        "ai-agents",
+        "ai-comic",
+        "ai-content-creation",
+        "ai-filmmaking",
+        "ai-short-drama"
+      ],
+      "publishedAt": "2026-12-19T18:53:22Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "hn:50967788",
+      "kind": "news",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "desc": "Hacker News · 76 points · 8 comments",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-19T17:41:33Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:xhongc/ai_story",
+      "kind": "tool",
+      "title": "xhongc/ai_story",
+      "desc": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具",
+      "url": "https://github.com/xhongc/ai_story",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-comic",
+        "ai-content-creation",
+        "ai-filmmaking"
+      ],
+      "publishedAt": "2026-12-19T16:30:13Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
+      "kind": "tool",
+      "title": "promptslab/Awesome-Prompt-Engineering",
+      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
+      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+      "source": "GitHub",
+      "tags": [
+        "chatgpt",
+        "chatgpt-api",
+        "deep-learning",
+        "few-shot-learning",
+        "gpt"
+      ],
+      "publishedAt": "2026-12-19T11:47:50Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "gh-repo:f/prompts.chat",
+      "kind": "prompt",
+      "title": "f/prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts"
+      ],
+      "publishedAt": "2026-12-19T07:05:37Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "gh-repo:scenario-labs/blender-plugin",
@@ -82,122 +236,64 @@
         "blender"
       ],
       "publishedAt": "2026-12-18T19:06:50Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "gh-repo:HBAI-Ltd/Toonflow-app",
-      "kind": "tool",
-      "title": "HBAI-Ltd/Toonflow-app",
-      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infini…",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-      "source": "GitHub",
-      "tags": [
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking",
-        "ai-short-drama"
-      ],
-      "publishedAt": "2026-12-18T18:46:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50955160",
       "kind": "news",
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "desc": "Hacker News · 110 points · 58 comments",
+      "desc": "Hacker News · 121 points · 64 comments",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T18:16:57Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50954030",
       "kind": "news",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "desc": "Hacker News · 157 points · 232 comments",
+      "desc": "Hacker News · 194 points · 269 comments",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T16:59:32Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50953555",
       "kind": "news",
       "title": "Ask HN: Intentional Typos on HN?",
-      "desc": "Hacker News · 74 points · 160 comments",
+      "desc": "Hacker News · 96 points · 180 comments",
       "url": "https://news.ycombinator.com/item?id=50953555",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T16:31:04Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
-      "id": "gh-repo:FurkanGozukara/Stable-Diffusion",
-      "kind": "tool",
-      "title": "FurkanGozukara/Stable-Diffusion",
-      "desc": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Course…",
-      "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
-      "source": "GitHub",
+      "id": "hn:50951469",
+      "kind": "news",
+      "title": "Notes from atop the A.I. summit",
+      "desc": "Hacker News · 206 points · 113 comments",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "Hacker News",
       "tags": [
-        "ai-art",
-        "coding",
-        "deepfake-generation",
-        "dreambooth",
-        "education"
+        "news"
       ],
-      "publishedAt": "2026-12-18T13:58:28Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
-      "kind": "tool",
-      "title": "promptslab/Awesome-Prompt-Engineering",
-      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
-      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
-      "source": "GitHub",
-      "tags": [
-        "chatgpt",
-        "chatgpt-api",
-        "deep-learning",
-        "few-shot-learning",
-        "gpt"
-      ],
-      "publishedAt": "2026-12-18T12:24:45Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "gh-repo:f/prompts.chat",
-      "kind": "prompt",
-      "title": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "artificial-intelligence",
-        "awesome-list",
-        "chatgpt",
-        "chatgpt-prompts"
-      ],
-      "publishedAt": "2026-12-18T07:15:03Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "publishedAt": "2026-12-18T13:52:39Z",
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "gh-repo:Anil-matcha/Open-Generative-AI",
@@ -214,40 +310,22 @@
         "image-to-video"
       ],
       "publishedAt": "2026-12-18T06:55:22Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50941287",
       "kind": "news",
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "desc": "Hacker News · 62 points · 33 comments",
+      "desc": "Hacker News · 65 points · 36 comments",
       "url": "https://whiteboard.build/",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-17T19:35:30Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "gh-repo:asgeirtj/system_prompts_leaks",
-      "kind": "prompt",
-      "title": "asgeirtj/system_prompts_leaks",
-      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex…",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "ai-prompts",
-        "anthropic",
-        "chatbot"
-      ],
-      "publishedAt": "2026-12-17T17:11:45Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.29393",
@@ -261,22 +339,22 @@
         "research"
       ],
       "publishedAt": "2026-12-17T13:51:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50934735",
       "kind": "news",
       "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "desc": "Hacker News · 41 points · 6 comments",
+      "desc": "Hacker News · 43 points · 6 comments",
       "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-17T12:24:57Z",
-      "firstSeenAt": "2026-12-18T05:14:23.185397Z",
-      "lastSeenAt": "2026-12-18T05:14:23.185397Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.29072",
@@ -308,22 +386,22 @@
         "fastapi"
       ],
       "publishedAt": "2026-12-17T10:55:48Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50933107",
       "kind": "news",
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "desc": "Hacker News · 749 points · 350 comments",
+      "desc": "Hacker News · 755 points · 351 comments",
       "url": "https://news.ycombinator.com/item?id=50933107",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-17T09:18:12Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.28528",
@@ -337,8 +415,8 @@
         "research"
       ],
       "publishedAt": "2026-12-17T07:24:06Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.28290",
@@ -352,8 +430,8 @@
         "research"
       ],
       "publishedAt": "2026-12-17T04:52:55Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50929977",
@@ -381,8 +459,8 @@
         "research"
       ],
       "publishedAt": "2026-12-17T02:40:36Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50927814",
@@ -424,8 +502,8 @@
         "research"
       ],
       "publishedAt": "2026-12-16T20:36:40Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.27713",
@@ -454,8 +532,8 @@
         "research"
       ],
       "publishedAt": "2026-12-16T19:00:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.29367",
@@ -469,8 +547,8 @@
         "research"
       ],
       "publishedAt": "2026-12-16T19:00:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.29142",
@@ -520,7 +598,7 @@
       "id": "hf-model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "kind": "model",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "desc": "Hugging Face · likes 1,511 · downloads 6,081 · image-text-to-text",
+      "desc": "Hugging Face · likes 1,800 · downloads 15,516 · image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face",
       "tags": [
@@ -532,14 +610,14 @@
         "de"
       ],
       "publishedAt": "2026-12-16T13:29:19Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "kind": "model",
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "desc": "Hugging Face · likes 568 · downloads 1,840 · image-text-to-text",
+      "desc": "Hugging Face · likes 669 · downloads 4,434 · image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "source": "Hugging Face",
       "tags": [
@@ -551,8 +629,8 @@
         "de"
       ],
       "publishedAt": "2026-12-16T13:27:53Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50917761",
@@ -565,24 +643,6 @@
         "news"
       ],
       "publishedAt": "2026-12-16T11:02:32Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "gh-repo:xhongc/ai_story",
-      "kind": "tool",
-      "title": "xhongc/ai_story",
-      "desc": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具",
-      "url": "https://github.com/xhongc/ai_story",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking"
-      ],
-      "publishedAt": "2026-12-16T07:50:16Z",
       "firstSeenAt": "2026-12-19T05:03:33.910016Z",
       "lastSeenAt": "2026-12-19T05:03:33.910016Z"
     },
@@ -601,8 +661,8 @@
         "claude-code"
       ],
       "publishedAt": "2026-12-16T05:14:27Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50914832",
@@ -636,7 +696,7 @@
       "id": "hf-model:LoyalAI/loyal-6gb",
       "kind": "model",
       "title": "LoyalAI/loyal-6gb",
-      "desc": "Hugging Face · likes 508 · downloads 147,378 · text-generation",
+      "desc": "Hugging Face · likes 577 · downloads 219,511 · text-generation",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "source": "Hugging Face",
       "tags": [
@@ -649,8 +709,8 @@
         "reasoning"
       ],
       "publishedAt": "2026-12-16T02:51:33Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50912915",
@@ -799,8 +859,8 @@
         "codex-skill"
       ],
       "publishedAt": "2026-12-15T13:44:28Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.24235",
@@ -821,7 +881,7 @@
       "id": "hf-space:Amazon-FAR/Ora",
       "kind": "art",
       "title": "Amazon-FAR/Ora",
-      "desc": "Hugging Face Space · docker demo · likes 42",
+      "desc": "Hugging Face Space · docker demo · likes 45",
       "url": "https://huggingface.co/spaces/Amazon-FAR/Ora",
       "source": "Hugging Face Spaces",
       "tags": [
@@ -829,14 +889,14 @@
         "docker"
       ],
       "publishedAt": "2026-12-14T23:35:45Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-model:apple/FLiTo",
       "kind": "model",
       "title": "apple/FLiTo",
-      "desc": "Hugging Face · likes 444 · downloads 0 · image-to-3d",
+      "desc": "Hugging Face · likes 553 · downloads 0 · image-to-3d",
       "url": "https://huggingface.co/apple/FLiTo",
       "source": "Hugging Face",
       "tags": [
@@ -848,8 +908,8 @@
         "dataset:allenai/objaverse"
       ],
       "publishedAt": "2026-12-14T20:22:01Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.25628",
@@ -863,8 +923,8 @@
         "research"
       ],
       "publishedAt": "2026-12-14T19:00:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.24625",
@@ -968,8 +1028,8 @@
         "research"
       ],
       "publishedAt": "2026-12-14T19:00:00Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hf-paper:2612.21769",
@@ -1015,8 +1075,8 @@
         "claude-code-plugin"
       ],
       "publishedAt": "2026-12-14T17:44:57Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50891739",
@@ -1072,8 +1132,8 @@
         "research"
       ],
       "publishedAt": "2026-12-14T13:55:40Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
+      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
+      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
       "id": "hn:50888693",
@@ -1191,73 +1251,6 @@
       "publishedAt": "2026-12-13T19:00:00Z",
       "firstSeenAt": "2026-12-15T19:30:11.302708Z",
       "lastSeenAt": "2026-12-15T19:30:11.302708Z"
-    },
-    {
-      "id": "hf-paper:2612.21921",
-      "kind": "news",
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "desc": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce…",
-      "url": "https://huggingface.co/papers/2612.21921",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "firstSeenAt": "2026-12-16T11:43:37.428733Z",
-      "lastSeenAt": "2026-12-16T11:43:37.428733Z"
-    },
-    {
-      "id": "hf-paper:2612.21511",
-      "kind": "news",
-      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "desc": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that…",
-      "url": "https://huggingface.co/papers/2612.21511",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "firstSeenAt": "2026-12-18T05:14:23.185397Z",
-      "lastSeenAt": "2026-12-18T05:14:23.185397Z"
-    },
-    {
-      "id": "gh-repo:blader/humanizer",
-      "kind": "prompt",
-      "title": "blader/humanizer",
-      "desc": "Agent skill that removes signs of AI-generated writing from text",
-      "url": "https://github.com/blader/humanizer",
-      "source": "GitHub",
-      "tags": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude"
-      ],
-      "publishedAt": "2026-12-13T07:49:04Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
-    },
-    {
-      "id": "hf-model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "desc": "Hugging Face · likes 3,869 · downloads 90,338 · image-text-to-text",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source": "Hugging Face",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "deepseek_v41",
-        "text-generation",
-        "image-text-to-text",
-        "conversational"
-      ],
-      "publishedAt": "2026-12-12T15:40:56Z",
-      "firstSeenAt": "2026-12-19T05:03:33.910016Z",
-      "lastSeenAt": "2026-12-19T05:03:33.910016Z"
     }
   ]
 }
