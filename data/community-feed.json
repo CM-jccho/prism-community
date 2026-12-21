@@ -1,18 +1,168 @@
 {
   "version": 1,
   "generatedBy": "scripts/update_feed.py",
-  "updatedAt": "2026-12-20T04:53:56.376890Z",
-  "updatedAtKst": "2026-12-20 13:53 KST",
+  "updatedAt": "2026-12-21T05:30:10.140537Z",
+  "updatedAtKst": "2026-12-21 14:30 KST",
   "sources": [
     "Hugging Face models (12)",
     "Hugging Face papers (10)",
     "Hugging Face Spaces (12)",
     "GitHub (16)",
-    "Hacker News (9)"
+    "Hacker News (7)"
   ],
   "failedSources": [],
   "count": 80,
   "items": [
+    {
+      "id": "gh-repo:xhongc/ai_story",
+      "kind": "tool",
+      "title": "xhongc/ai_story",
+      "desc": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具",
+      "url": "https://github.com/xhongc/ai_story",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-comic",
+        "ai-content-creation",
+        "ai-filmmaking"
+      ],
+      "publishedAt": "2026-12-21T03:51:22Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "hn:50984133",
+      "kind": "news",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "desc": "Hacker News · 122 points · 72 comments",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-21T01:45:19Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "hn:50984048",
+      "kind": "news",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "desc": "Hacker News · 279 points · 56 comments",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "hn:50983657",
+      "kind": "news",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "desc": "Hacker News · 388 points · 125 comments",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News",
+      "tags": [
+        "news"
+      ],
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "gh-repo:headroomlabs-ai/headroom",
+      "kind": "prompt",
+      "title": "headroomlabs-ai/headroom",
+      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub",
+      "tags": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression"
+      ],
+      "publishedAt": "2026-12-20T22:54:09Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "gh-repo:Imbad0202/academic-research-skills",
+      "kind": "prompt",
+      "title": "Imbad0202/academic-research-skills",
+      "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "source": "GitHub",
+      "tags": [
+        "academic-pipeline",
+        "academic-writing",
+        "ai-research",
+        "claude",
+        "claude-code"
+      ],
+      "publishedAt": "2026-12-20T12:51:42Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
+      "kind": "tool",
+      "title": "promptslab/Awesome-Prompt-Engineering",
+      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
+      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
+      "source": "GitHub",
+      "tags": [
+        "chatgpt",
+        "chatgpt-api",
+        "deep-learning",
+        "few-shot-learning",
+        "gpt"
+      ],
+      "publishedAt": "2026-12-20T11:54:44Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
+      "kind": "tool",
+      "title": "Anil-matcha/Open-Generative-AI",
+      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+      "source": "GitHub",
+      "tags": [
+        "ai-image-generation",
+        "ai-video-generation",
+        "fal-ai-alternative",
+        "generative-ai",
+        "image-to-video"
+      ],
+      "publishedAt": "2026-12-20T08:29:16Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "gh-repo:f/prompts.chat",
+      "kind": "prompt",
+      "title": "f/prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts"
+      ],
+      "publishedAt": "2026-12-20T07:11:01Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
     {
       "id": "gh-repo:asgeirtj/system_prompts_leaks",
       "kind": "prompt",
@@ -28,8 +178,8 @@
         "chatbot"
       ],
       "publishedAt": "2026-12-20T04:53:42Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "gh-repo:FurkanGozukara/Stable-Diffusion",
@@ -46,8 +196,8 @@
         "education"
       ],
       "publishedAt": "2026-12-20T03:37:23Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "gh-repo:microsoft/generative-ai-for-beginners",
@@ -64,26 +214,8 @@
         "generative-ai"
       ],
       "publishedAt": "2026-12-20T03:28:24Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
-    },
-    {
-      "id": "gh-repo:Imbad0202/academic-research-skills",
-      "kind": "prompt",
-      "title": "Imbad0202/academic-research-skills",
-      "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-      "url": "https://github.com/Imbad0202/academic-research-skills",
-      "source": "GitHub",
-      "tags": [
-        "academic-pipeline",
-        "academic-writing",
-        "ai-research",
-        "claude",
-        "claude-code"
-      ],
-      "publishedAt": "2026-12-20T01:53:34Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "gh-repo:blader/humanizer",
@@ -100,26 +232,8 @@
         "claude"
       ],
       "publishedAt": "2026-12-19T23:47:48Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
-    },
-    {
-      "id": "gh-repo:headroomlabs-ai/headroom",
-      "kind": "prompt",
-      "title": "headroomlabs-ai/headroom",
-      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "source": "GitHub",
-      "tags": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression"
-      ],
-      "publishedAt": "2026-12-19T23:30:58Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50969502",
@@ -150,76 +264,41 @@
         "ai-short-drama"
       ],
       "publishedAt": "2026-12-19T18:53:22Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50967788",
       "kind": "news",
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "desc": "Hacker News · 76 points · 8 comments",
+      "desc": "Hacker News · 90 points · 9 comments",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-19T17:41:33Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
-      "id": "gh-repo:xhongc/ai_story",
-      "kind": "tool",
-      "title": "xhongc/ai_story",
-      "desc": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具",
-      "url": "https://github.com/xhongc/ai_story",
-      "source": "GitHub",
+      "id": "hf-model:unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "kind": "model",
+      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "desc": "Hugging Face · likes 502 · downloads 950,703 · image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "source": "Hugging Face",
       "tags": [
-        "ai",
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking"
+        "transformers",
+        "gguf",
+        "unsloth",
+        "meta",
+        "muse_glimmer",
+        "image-text-to-text"
       ],
-      "publishedAt": "2026-12-19T16:30:13Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
-    },
-    {
-      "id": "gh-repo:promptslab/Awesome-Prompt-Engineering",
-      "kind": "tool",
-      "title": "promptslab/Awesome-Prompt-Engineering",
-      "desc": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
-      "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
-      "source": "GitHub",
-      "tags": [
-        "chatgpt",
-        "chatgpt-api",
-        "deep-learning",
-        "few-shot-learning",
-        "gpt"
-      ],
-      "publishedAt": "2026-12-19T11:47:50Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
-    },
-    {
-      "id": "gh-repo:f/prompts.chat",
-      "kind": "prompt",
-      "title": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
-      "source": "GitHub",
-      "tags": [
-        "ai",
-        "artificial-intelligence",
-        "awesome-list",
-        "chatgpt",
-        "chatgpt-prompts"
-      ],
-      "publishedAt": "2026-12-19T07:05:37Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "publishedAt": "2026-12-18T22:10:22Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "gh-repo:scenario-labs/blender-plugin",
@@ -236,50 +315,50 @@
         "blender"
       ],
       "publishedAt": "2026-12-18T19:06:50Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50955160",
       "kind": "news",
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "desc": "Hacker News · 121 points · 64 comments",
+      "desc": "Hacker News · 122 points · 64 comments",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T18:16:57Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50954030",
       "kind": "news",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "desc": "Hacker News · 194 points · 269 comments",
+      "desc": "Hacker News · 200 points · 275 comments",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T16:59:32Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50953555",
       "kind": "news",
       "title": "Ask HN: Intentional Typos on HN?",
-      "desc": "Hacker News · 96 points · 180 comments",
+      "desc": "Hacker News · 100 points · 182 comments",
       "url": "https://news.ycombinator.com/item?id=50953555",
       "source": "Hacker News",
       "tags": [
         "news"
       ],
       "publishedAt": "2026-12-18T16:31:04Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50951469",
@@ -296,22 +375,23 @@
       "lastSeenAt": "2026-12-20T04:53:56.376890Z"
     },
     {
-      "id": "gh-repo:Anil-matcha/Open-Generative-AI",
-      "kind": "tool",
-      "title": "Anil-matcha/Open-Generative-AI",
-      "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "source": "GitHub",
+      "id": "hf-model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "desc": "Hugging Face · likes 498 · downloads 4,868 · text-generation",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face",
       "tags": [
-        "ai-image-generation",
-        "ai-video-generation",
-        "fal-ai-alternative",
-        "generative-ai",
-        "image-to-video"
+        "transformers",
+        "safetensors",
+        "nemotron_h",
+        "text-generation",
+        "nvidia",
+        "nemotron-labs-cascade-3"
       ],
-      "publishedAt": "2026-12-18T06:55:22Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "publishedAt": "2026-12-18T05:31:50Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50941287",
@@ -326,6 +406,21 @@
       "publishedAt": "2026-12-17T19:35:30Z",
       "firstSeenAt": "2026-12-20T04:53:56.376890Z",
       "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+    },
+    {
+      "id": "hf-paper:2612.30215",
+      "kind": "news",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "desc": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, ta…",
+      "url": "https://huggingface.co/papers/2612.30215",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-17T19:00:00Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-paper:2612.29393",
@@ -386,8 +481,8 @@
         "fastapi"
       ],
       "publishedAt": "2026-12-17T10:55:48Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50933107",
@@ -521,6 +616,21 @@
       "lastSeenAt": "2026-12-18T05:14:23.185397Z"
     },
     {
+      "id": "hf-paper:2612.29491",
+      "kind": "news",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "desc": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-fir…",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-16T19:00:00Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
       "id": "hf-paper:2612.29445",
       "kind": "news",
       "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
@@ -566,6 +676,36 @@
       "lastSeenAt": "2026-12-18T05:14:23.185397Z"
     },
     {
+      "id": "hf-paper:2612.28863",
+      "kind": "news",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "desc": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatc…",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-16T19:00:00Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
+      "id": "hf-paper:2612.22483",
+      "kind": "news",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "desc": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within mi…",
+      "url": "https://huggingface.co/papers/2612.22483",
+      "source": "HF Daily Papers",
+      "tags": [
+        "paper",
+        "research"
+      ],
+      "publishedAt": "2026-12-16T19:00:00Z",
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
+    },
+    {
       "id": "hn:50922488",
       "kind": "news",
       "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
@@ -598,7 +738,7 @@
       "id": "hf-model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "kind": "model",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "desc": "Hugging Face · likes 1,800 · downloads 15,516 · image-text-to-text",
+      "desc": "Hugging Face · likes 2,036 · downloads 20,465 · image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face",
       "tags": [
@@ -610,14 +750,14 @@
         "de"
       ],
       "publishedAt": "2026-12-16T13:29:19Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "kind": "model",
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "desc": "Hugging Face · likes 669 · downloads 4,434 · image-text-to-text",
+      "desc": "Hugging Face · likes 757 · downloads 5,548 · image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "source": "Hugging Face",
       "tags": [
@@ -629,8 +769,8 @@
         "de"
       ],
       "publishedAt": "2026-12-16T13:27:53Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50917761",
@@ -661,8 +801,8 @@
         "claude-code"
       ],
       "publishedAt": "2026-12-16T05:14:27Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50914832",
@@ -696,7 +836,7 @@
       "id": "hf-model:LoyalAI/loyal-6gb",
       "kind": "model",
       "title": "LoyalAI/loyal-6gb",
-      "desc": "Hugging Face · likes 577 · downloads 219,511 · text-generation",
+      "desc": "Hugging Face · likes 649 · downloads 265,439 · text-generation",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "source": "Hugging Face",
       "tags": [
@@ -709,8 +849,8 @@
         "reasoning"
       ],
       "publishedAt": "2026-12-16T02:51:33Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50912915",
@@ -859,8 +999,8 @@
         "codex-skill"
       ],
       "publishedAt": "2026-12-15T13:44:28Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-paper:2612.24235",
@@ -881,7 +1021,7 @@
       "id": "hf-space:Amazon-FAR/Ora",
       "kind": "art",
       "title": "Amazon-FAR/Ora",
-      "desc": "Hugging Face Space · docker demo · likes 45",
+      "desc": "Hugging Face Space · docker demo · likes 49",
       "url": "https://huggingface.co/spaces/Amazon-FAR/Ora",
       "source": "Hugging Face Spaces",
       "tags": [
@@ -889,14 +1029,14 @@
         "docker"
       ],
       "publishedAt": "2026-12-14T23:35:45Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-model:apple/FLiTo",
       "kind": "model",
       "title": "apple/FLiTo",
-      "desc": "Hugging Face · likes 553 · downloads 0 · image-to-3d",
+      "desc": "Hugging Face · likes 656 · downloads 0 · image-to-3d",
       "url": "https://huggingface.co/apple/FLiTo",
       "source": "Hugging Face",
       "tags": [
@@ -908,8 +1048,8 @@
         "dataset:allenai/objaverse"
       ],
       "publishedAt": "2026-12-14T20:22:01Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-paper:2612.25628",
@@ -1028,8 +1168,8 @@
         "research"
       ],
       "publishedAt": "2026-12-14T19:00:00Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hf-paper:2612.21769",
@@ -1075,8 +1215,8 @@
         "claude-code-plugin"
       ],
       "publishedAt": "2026-12-14T17:44:57Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
+      "firstSeenAt": "2026-12-21T05:30:10.140537Z",
+      "lastSeenAt": "2026-12-21T05:30:10.140537Z"
     },
     {
       "id": "hn:50891739",
@@ -1117,138 +1257,6 @@
         "news"
       ],
       "publishedAt": "2026-12-14T13:59:18Z",
-      "firstSeenAt": "2026-12-15T19:30:11.302708Z",
-      "lastSeenAt": "2026-12-15T19:30:11.302708Z"
-    },
-    {
-      "id": "hf-paper:2612.22924",
-      "kind": "news",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "desc": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reco…",
-      "url": "https://huggingface.co/papers/2612.22924",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-14T13:55:40Z",
-      "firstSeenAt": "2026-12-20T04:53:56.376890Z",
-      "lastSeenAt": "2026-12-20T04:53:56.376890Z"
-    },
-    {
-      "id": "hn:50888693",
-      "kind": "news",
-      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-      "desc": "Hacker News · 52 points · 10 comments",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-14T12:06:02Z",
-      "firstSeenAt": "2026-12-14T13:57:12.417783Z",
-      "lastSeenAt": "2026-12-14T13:57:12.417783Z"
-    },
-    {
-      "id": "hn:50886353",
-      "kind": "news",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "desc": "Hacker News · 104 points · 120 comments",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-14T06:52:28Z",
-      "firstSeenAt": "2026-12-15T19:30:11.302708Z",
-      "lastSeenAt": "2026-12-15T19:30:11.302708Z"
-    },
-    {
-      "id": "hf-paper:2612.21694",
-      "kind": "news",
-      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-      "desc": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pip…",
-      "url": "https://huggingface.co/papers/2612.21694",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-14T02:54:28Z",
-      "firstSeenAt": "2026-12-18T05:14:23.185397Z",
-      "lastSeenAt": "2026-12-18T05:14:23.185397Z"
-    },
-    {
-      "id": "hn:50883914",
-      "kind": "news",
-      "title": "Young viewers are losing interest in AI-made content",
-      "desc": "Hacker News · 581 points · 814 comments",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "source": "Hacker News",
-      "tags": [
-        "news"
-      ],
-      "publishedAt": "2026-12-14T01:37:28Z",
-      "firstSeenAt": "2026-12-15T19:30:11.302708Z",
-      "lastSeenAt": "2026-12-15T19:30:11.302708Z"
-    },
-    {
-      "id": "hf-paper:2612.23105",
-      "kind": "news",
-      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-      "desc": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural qu…",
-      "url": "https://huggingface.co/papers/2612.23105",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "firstSeenAt": "2026-12-17T05:45:37.625756Z",
-      "lastSeenAt": "2026-12-17T05:45:37.625756Z"
-    },
-    {
-      "id": "hf-paper:2612.22854",
-      "kind": "news",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "desc": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech,…",
-      "url": "https://huggingface.co/papers/2612.22854",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "firstSeenAt": "2026-12-18T05:14:23.185397Z",
-      "lastSeenAt": "2026-12-18T05:14:23.185397Z"
-    },
-    {
-      "id": "hf-paper:2612.22806",
-      "kind": "news",
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-      "desc": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions fro…",
-      "url": "https://huggingface.co/papers/2612.22806",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
-      "firstSeenAt": "2026-12-15T19:30:11.302708Z",
-      "lastSeenAt": "2026-12-15T19:30:11.302708Z"
-    },
-    {
-      "id": "hf-paper:2612.22396",
-      "kind": "news",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "desc": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely…",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "source": "HF Daily Papers",
-      "tags": [
-        "paper",
-        "research"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z",
       "firstSeenAt": "2026-12-15T19:30:11.302708Z",
       "lastSeenAt": "2026-12-15T19:30:11.302708Z"
     }
