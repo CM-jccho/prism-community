@@ -1,60 +1,58 @@
-# PRISM launch copy — English (EN)
+# PRISM v2.0 launch copy — English (EN)
 
 - **Channels**: Threads `@moa_daily80` · X `@jc_moa80`
-- **Link**: `{{LIVE_URL}}` (= `https://cm-jccho.github.io/prism-community/`)
-- **Tone**: plain and specific. Show what it is before saying it is good. Never hide a price or a link.
-- **Before posting**: only publish when all four items in [Legal check](#legal-check) are PASS.
+- **Link**: `{{LIVE_URL}}` (= `https://prism-community-green.vercel.app/`)
+- **Tone**: plain-spoken. Show what it does before saying it is good. Say clearly that it is free.
+- **Before posting**: all items in [Check](#check) must be PASS.
 
 ---
 
-## 1. Threads (4 posts — no link in 1/4, link in the last)
+## 1. Thread (4 posts — no link in 1/4 and 2/4, link only in 4/4)
 
-### 1/4 — hook
+### 1/4 — Hook
 
 ```
-A folder of AI images is only half the work.
-You cannot make the same thing again without the prompt you used that day.
+A gallery of AI-made work is only half of it.
+If the prompt behind it is gone, you cannot make it again.
 
-So I built a small community where the prompt stays attached under the result.
+So I built a community where the prompt sits right under the work.
 It is called PRISM, and it runs in Korean, English, Chinese and Japanese.
 ```
 
-### 2/4 — what it does
+### 2/4 — What you can do (all free)
 
 ```
-What you can do in PRISM
+What PRISM does
 
-· Post an AI work and the prompt you used sits right under it
-· One-click copy, and anyone can remix your prompt into their own version
-· Levels actually lock things — Lv.1 Seed sees a blurred prompt, Lv.2 Builder opens it
-· Lv.3 votes for the best prompt, Lv.4 picks curator works and opens weekly challenges
-· One button switches KO / EN / ZH / JA
+· Post AI-made work — the prompt you used sticks to it
+· From your first visit: read the full prompt and copy it in one tap
+· Leave a suggestion in the comments, upload work and earn XP
+· Levels are names you grow into — Lv.2 Builder (remix), Lv.3 Master (best-prompt vote), Lv.4 Curator (curator picks)
+· Switch KO/EN/ZH/JA from the language button in the header
+
+No sign-in, no payment.
 ```
 
-### 3/4 — the shop (prices and links as they are)
+### 3/4 — Free resources
 
 ```
-There is a market inside. Two real products I make and sell myself.
+The Resources tab has three free starter kits you can copy and use right away.
 
-1) MOA Hive — AI team setup pack
-   6 industry packs + 50 practical prompts, five-role master instructions (KO·EN)
-   9,900 KRW (list 29,000 KRW) · https://www.latpeed.com/products/VTtxq
+1) 5-minute morning work brief — turn yesterday and today into one page
+2) Five-card social post planner — from hook to save nudge
+3) Plain rewrite for AI-sounding drafts — edit a draft into a human voice
 
-2) The Cast Iron Field Guide
-   Choosing, seasoning, cooking, restoring — Korean and English PDF, 20 pages each
-   4,900 KRW (list 9,900 KRW) · https://www.latpeed.com/products/8q7nI
-
-Both are digital files with no shipping. Payment and refunds are handled by Rapid.
+One tap copies a kit to your clipboard. All free.
 ```
 
-### 4/4 — the free route + link
+### 4/4 — Invite + link
 
 ```
-There is still a free way to open prompts.
-Post three works and you become Lv.2 Builder — from then the full prompt is visible.
+If you know someone who would like this, send them one link.
+They can read and copy prompts the moment it opens.
 
-PRISM is a beta demo that opens in your browser with no sign-up.
-What you write and upload stays in your own browser, not on a server.
+PRISM is a beta demo that runs in your browser with no sign-in.
+Posts and works are saved only in your own browser, not on a server.
 
 👉 {{LIVE_URL}}
 ```
@@ -63,58 +61,37 @@ What you write and upload stays in your own browser, not on a server.
 
 ## 2. X (@jc_moa80) — under 280 characters
 
-### Post 1 (pinned)
+### Tweet 1 (pin)
 
 ```
-AI results without their prompts are half the work. So I built PRISM — a small community where every result carries the prompt that made it.
+A gallery of AI work is half the story. So I built PRISM: a community where the prompt sits under the work.
 
-KO/EN/ZH/JA, level-locked prompts, remixes, weekly challenges. Beta demo, no sign-up.
+Korean · English · Chinese · Japanese. From the first visit: read the prompt, one-tap copy, upload — all free.
+Remixes and weekly challenges keep it going.
 
 {{LIVE_URL}}
 ```
 
-### Post 2 (market, optional)
+### Tweet 2 (free resources, optional)
 
 ```
-The PRISM market has two things I make and sell myself.
+PRISM's Resources tab has three free prompt kits you can copy right away:
+· 5-minute morning work brief
+· Five-card social post planner
+· Plain rewrite for AI-sounding drafts
 
-· MOA Hive AI team setup pack — 9,900 KRW (list 29,000)
-· The Cast Iron Field Guide, KO+EN PDF — 4,900 KRW (list 9,900)
-
-Digital files, no shipping. Checkout on Rapid.
-https://www.latpeed.com/products/VTtxq
-https://www.latpeed.com/products/8q7nI
+One tap copies a kit to your clipboard. All free.
+{{LIVE_URL}}
 ```
 
 ---
 
-## 3. Reply / DM line
+## Check
 
-```
-Prompt locks open two ways: level up (3 works → Lv.2) or open them right away with the setup pack in the market. Tell me which one you would use.
-```
-
-## 4. Hashtags
-
-```
-#PRISM #prompt #AIart #promptengineering #ChatGPT #Claude #Midjourney #automation #solocreator
-```
-
-## 5. Image ideas
-
-1. Market screen capture at 390px, vertical
-2. Locked-prompt screen with a one-line note: "this is where it locks"
-3. The two product covers (`images/shop-moa-hive.svg`, `images/shop-cast-iron.svg`) side by side
-
----
-
-## Legal check
-
-| # | Item | How this copy handles it | Verdict |
-|---|---|---|---|
-| ① | No impersonation of OpenAI/Anthropic; name compatible tools only | Says "paste it into ChatGPT or Claude" as compatible tools. No claim of partnership, certification or an official app | PASS |
-| ② | No income or performance guarantees | No "earn money", "guaranteed", "always works". Benefits described only as contents (50 prompts, 20-page PDF) | PASS |
-| ③ | Only self-made images and audio | Only site captures and self-made SVG covers. No third-party logos or screenshots | PASS |
-| ④ | Prices and links shown transparently | 9,900 KRW (list 29,000) / 4,900 KRW (list 9,900), Rapid links in full, digital delivery and refund terms stated | PASS |
-
-Extra: PRISM is a local-storage beta demo, so do not say "now live as a service" or quote user numbers.
+| Criterion | Verdict | Note |
+|---|:---:|---|
+| No impersonation (no official/partner claims) | PASS | Tool names only as compatible tools |
+| No hype or income promises | PASS | Only functional facts |
+| Own images only | PASS | Site captures and local SVG only |
+| No paid wording (free, no payment) | PASS | v2.0 is entirely free |
+| Beta demo (local storage) disclosed | PASS | Stated in 4/4 and tweet 1 |

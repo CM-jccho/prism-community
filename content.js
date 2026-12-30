@@ -55,10 +55,10 @@ window.PRISM_SEED_DATA = (() => {
         {
           author: 'seorin', type: 'general', h: 0.4, likes: 12,
           texts: {
-            ko: '간판 색감 진짜 미쳤다… 저장했어요 ',
-            en: 'The sign colors are unreal… saved ',
-            zh: '招牌的色调太绝了…已收藏 ',
-            ja: '看板の色味が本当にすごい…保存しました '
+            ko: '간판 색감 진짜 미쳤다… 저장했어요 🔥',
+            en: 'The sign colors are unreal… saved 🔥',
+            zh: '招牌的色调太绝了…已收藏 🔥',
+            ja: '看板の色味が本当にすごい…保存しました 🔥'
           }
         },
         {
@@ -72,10 +72,10 @@ window.PRISM_SEED_DATA = (() => {
           replies: [{
             author: 'yuri', h: 0.3,
             texts: {
-              ko: '오 85mm는 못 해봤네요. 다음 렌더에 바로 넣어볼게요 ',
-              en: 'Oh, I have not tried 85mm. Putting it in the next render ',
-              zh: '哦，85mm还没试过，下次渲染就用上 ',
-              ja: 'お、85mmはまだ試してないです。次のレンダーですぐ入れます '
+              ko: '오 85mm는 못 해봤네요. 다음 렌더에 바로 넣어볼게요 🙌',
+              en: 'Oh, I have not tried 85mm. Putting it in the next render 🙌',
+              zh: '哦，85mm还没试过，下次渲染就用上 🙌',
+              ja: 'お、85mmはまだ試してないです。次のレンダーですぐ入れます 🙌'
             }
           }]
         },
@@ -100,10 +100,10 @@ window.PRISM_SEED_DATA = (() => {
         {
           author: 'bom', type: 'general', h: 0.2, likes: 5,
           texts: {
-            ko: '비 오는 날 감성 그대로네요. 바탕화면으로 씁니다 ',
-            en: 'Exactly the rainy-day mood. Using it as my wallpaper ',
-            zh: '雨天的氛围拿捏住了，拿来当壁纸 ',
-            ja: '雨の日の雰囲気そのものですね。壁紙にします '
+            ko: '비 오는 날 감성 그대로네요. 바탕화면으로 씁니다 🌃',
+            en: 'Exactly the rainy-day mood. Using it as my wallpaper 🌃',
+            zh: '雨天的氛围拿捏住了，拿来当壁纸 🌃',
+            ja: '雨の日の雰囲気そのものですね。壁紙にします 🌃'
           }
         }
       ]
@@ -575,7 +575,7 @@ window.PRISM_SEED_DATA = (() => {
 
   const notifications = [
     {
-      icon: '', minutesAgo: 3, read: false,
+      icon: '🔥', minutesAgo: 3, read: false,
       texts: {
         ko: '내 프롬프트에 공감 12개가 달렸어요',
         en: 'Your prompt got 12 reactions',
@@ -584,7 +584,7 @@ window.PRISM_SEED_DATA = (() => {
       }
     },
     {
-      icon: '', minutesAgo: 62, read: false,
+      icon: '👑', minutesAgo: 62, read: false,
       texts: {
         ko: '큐레이터 유리가 회원님의 작품을 저장했어요',
         en: 'Curator Yuri saved your work',
@@ -593,7 +593,7 @@ window.PRISM_SEED_DATA = (() => {
       }
     },
     {
-      icon: '', minutesAgo: 300, read: false,
+      icon: '🏆', minutesAgo: 300, read: false,
       texts: {
         ko: '이번 주 챌린지 ‘투명함’ 마감이 3일 남았어요',
         en: 'This week’s challenge “Transparency” closes in 3 days',
@@ -602,7 +602,7 @@ window.PRISM_SEED_DATA = (() => {
       }
     },
     {
-      icon: '', minutesAgo: 1560, read: true,
+      icon: '⚡', minutesAgo: 1560, read: true,
       texts: {
         ko: '프롬프트 3개를 올리면 Builder 등급이 열려요',
         en: 'Post 3 prompts to unlock Builder',
@@ -612,5 +612,102 @@ window.PRISM_SEED_DATA = (() => {
     }
   ];
 
-  return { authors, posts, challenge, notifications };
+  /* Free starter prompt kits (v2.0 Resources tab). Every language carries its own copy. */
+  const kits = [
+    {
+      "id": "morning-brief",
+      "emoji": "🗂️",
+      "accent": "em",
+      "texts": {
+        "ko": {
+          "name": "아침 5분 업무 브리핑",
+          "tag": "#업무 #요약 #Claude·ChatGPT",
+          "desc": "어제 한 일과 오늘 할 일을 붙여넣으면, 우선순위와 첫 행동까지 한 장으로 정리합니다.",
+          "prompt": "너는 내 업무 비서야. 아래에 적은 어제 한 일과 오늘 할 일을 읽고, 5분 안에 끝낼 수 있게 이렇게 정리해 줘.\n\n1) 핵심 3줄 — 오늘 꼭 해야 할 일만, 중요한 순서로\n2) 일정 — 시간이 정해진 일은 시각과 함께\n3) 첫 행동 — 지금 바로 할 한 가지 (5분 안에 시작할 수 있는 크기로)\n4) 미룰 것 — 오늘 안 해도 되는 일과 그 이유 한 줄\n\n규칙: 추측으로 일을 만들지 말고, 내 메모에 없는 내용은 '확인 필요'라고 적어 줘. 말은 짧게, 불릿으로.\n\n[어제 한 일]\n-\n\n[오늘 할 일]\n-"
+        },
+        "en": {
+          "name": "5-minute morning work brief",
+          "tag": "#work #summary #Claude·ChatGPT",
+          "desc": "Paste what you did yesterday and what is on today, and get priorities and a first move on one page.",
+          "prompt": "You are my work assistant. Read my notes on yesterday and today below and lay out my day so I can finish the brief in five minutes.\n\n1) Top 3 lines — only what I must do today, most important first\n2) Schedule — anything with a fixed time, with the time\n3) First move — one thing to start right now (small enough to begin in five minutes)\n4) Later — what can wait today, with a one-line reason\n\nRules: do not invent tasks; mark anything not in my notes as \"needs checking\". Keep it short, use bullets.\n\n[Yesterday]\n-\n\n[Today]\n-"
+        },
+        "zh": {
+          "name": "五分钟晨间工作简报",
+          "tag": "#工作 #总结 #Claude·ChatGPT",
+          "desc": "粘贴昨天做的事和今天的待办，就能得到重点排序和第一步行动的一张简报。",
+          "prompt": "你是我的工作助理。请读下面关于昨天和今天的记录，帮我用五分钟整理好今天。\n\n1) 三条要点 — 今天必须做的事，按重要程度排序\n2) 日程 — 有固定时间的事，标上时间\n3) 第一步 — 现在就能开始的一件事（五分钟内能动手的大小）\n4) 可以缓一缓 — 今天不做也行的事，加一行理由\n\n规则：不要凭空编任务；我的记录里没有的内容，标成“待确认”。话要短，用要点列出。\n\n[昨天做的事]\n-\n\n[今天要做的事]\n-"
+        },
+        "ja": {
+          "name": "朝5分の仕事ブリーフ",
+          "tag": "#仕事 #要約 #Claude·ChatGPT",
+          "desc": "昨日やったことと今日やることを貼るだけで、優先順位と最初の一歩まで一枚に整理します。",
+          "prompt": "あなたは私の仕事アシスタントです。下の昨日やったこと・今日やることのメモを読み、5分で終わるように今日を整理してください。\n\n1) 要点3行 — 今日必ずやることだけ、大事な順に\n2) 予定 — 時間が決まっていることは時刻と一緒に\n3) 最初の一歩 — 今すぐ始められること一つ（5分で手を付けられる大きさ）\n4) 後回し — 今日やらなくていいことと、その理由を一行\n\nルール：推測でタスクを作らない。メモにない内容は「要確認」と書く。短く、箇条書きで。\n\n[昨日やったこと]\n-\n\n[今日やること]\n-"
+        }
+      }
+    },
+    {
+      "id": "card-news",
+      "emoji": "🃏",
+      "accent": "blue",
+      "texts": {
+        "ko": {
+          "name": "SNS 카드뉴스 5장 기획",
+          "tag": "#SNS #카드뉴스 #기획",
+          "desc": "한 줄 아이디어를 넣으면 훅 · 본문 5장 · 마지막 저장 유도까지 카드뉴스 대본을 만들어 줍니다.",
+          "prompt": "너는 SNS 카드뉴스 기획자야. 아래 주제로 5장짜리 카드뉴스 대본을 만들어 줘.\n\n주제: (여기에 한 줄로)\n독자: (예: 30대 직장인)\n목표: (예: 저장·공유)\n\n각 장은 이렇게 적어 줘.\n1장 — 훅: 첫 줄에서 멈추게 하는 말 (20자 안팎)\n2장 — 문제: 독자가 공감할 장면 한 가지\n3장 — 반전: 흔한 오해와 실제로 다른 점\n4장 — 방법: 오늘 바로 해볼 수 있는 3단계\n5장 — 마무리: 한 줄 요약 + 저장·팔로우 유도\n\n규칙: 한 장에 문장은 두 개까지. 숫자와 사례는 내가 준 것만 쓰고, 모르면 (확인 필요)라고 남겨 줘."
+        },
+        "en": {
+          "name": "Five-card social post planner",
+          "tag": "#social #carousel #planning",
+          "desc": "Drop in a one-line idea and get a five-card script: hook, body, and a closing save nudge.",
+          "prompt": "You are an SNS card-news planner. Build a five-card script on the topic below.\n\nTopic: (one line here)\nReader: (e.g. office workers in their 30s)\nGoal: (e.g. saves and shares)\n\nWrite each card like this.\nCard 1 — Hook: a line that stops the scroll (about 10 words)\nCard 2 — Problem: one scene the reader will recognise\nCard 3 — Twist: the common belief vs what is actually true\nCard 4 — Method: three steps they can try today\nCard 5 — Close: a one-line takeaway + a save/follow nudge\n\nRules: at most two sentences per card. Use only the numbers and examples I gave you; if you lack one, write (needs checking)."
+        },
+        "zh": {
+          "name": "社媒卡片新闻五张策划",
+          "tag": "#社媒 #卡片新闻 #策划",
+          "desc": "给一句灵感，就能得到钩子、五张正文和结尾收藏引导的卡片脚本。",
+          "prompt": "你是社媒卡片新闻策划。请围绕下面的主题写一份五张卡片的脚本。\n\n主题：（这里写一行）\n读者：（例：30岁上班族）\n目标：（例：收藏、转发）\n\n每一张这样写：\n第1张 — 钩子：让读者停下滑动的一句话（约20字）\n第2张 — 问题：读者会点头认同的一个场景\n第3张 — 反转：常见误解与真实情况的差别\n第4张 — 方法：今天就能试的三步\n第5张 — 收尾：一句话总结 + 收藏·关注引导\n\n规则：每张最多两句。数字和案例只用我给的；没有就写（待确认）。"
+        },
+        "ja": {
+          "name": "SNSカードニュース5枚プラン",
+          "tag": "#SNS #カードニュース #企画",
+          "desc": "一行のアイデアを入れると、フック・本文5枚・最後の保存誘導までカード台本を作ります。",
+          "prompt": "あなたはSNSのカードニュース企画者です。下のお題で5枚のカード台本を作ってください。\n\nお題：（ここに一行）\n読者：（例：30代会社員）\nゴール：（例：保存・シェア）\n\n各カードはこの形で。\n1枚目 — フック：スクロールを止める一言（20字前後）\n2枚目 — 問題：読者がうなずく場面を一つ\n3枚目 — 反転：よくある誤解と実際の違い\n4枚目 — 方法：今日すぐ試せる3ステップ\n5枚目 — 締め：一言まとめ + 保存・フォロー誘導\n\nルール：1枚あたり文は2つまで。数字と事例は私が渡したものだけを使い、なければ（要確認）と書く。"
+        }
+      }
+    },
+    {
+      "id": "plain-rewrite",
+      "emoji": "✍️",
+      "accent": "violet",
+      "texts": {
+        "ko": {
+          "name": "AI 티 나는 문장 다듬기",
+          "tag": "#글쓰기 #퇴고 #제안서",
+          "desc": "밋밋하거나 과장된 초안을 넣으면, 구체적이고 사람 말투로 다시 써 줍니다.",
+          "prompt": "너는 깐깐한 편집자야. 아래 초안을 '사람이 쓴 것처럼' 다시 써 줘.\n\n규칙\n1) 상투어·과장(혁신적, 획기적, 완벽한 등)은 빼고 사실로 바꿔 줘.\n2) 숫자·고유명사·날짜는 내가 쓴 그대로 둬. 지어내지 마.\n3) 문장은 25자 안팎으로 끊고, 한 문단에 한 가지 주장만.\n4) 애매하면 '무엇을·언제까지·누가'를 묻는 코멘트를 달아 줘.\n\n출력: [다듬은 글] / [바꾼 이유 3가지만]\n\n[초안]\n-"
+        },
+        "en": {
+          "name": "Plain rewrite for AI-sounding drafts",
+          "tag": "#writing #editing #proposal",
+          "desc": "Paste a flat or hyped draft and get it back specific, in a human voice.",
+          "prompt": "You are a strict editor. Rewrite the draft below so it reads like a person wrote it.\n\nRules\n1) Cut clichés and hype (revolutionary, game-changing, perfect) and replace them with facts.\n2) Keep my numbers, names and dates exactly. Do not invent any.\n3) Break sentences at about 15 words; one claim per paragraph.\n4) Where something is vague, add a comment asking what, by when, or who.\n\nOutput: [Rewritten text] / [Only 3 reasons for your changes]\n\n[Draft]\n-"
+        },
+        "zh": {
+          "name": "去掉 AI 味的句子润色",
+          "tag": "#写作 #润色 #提案",
+          "desc": "把平淡或夸张的草稿贴进来，改成具体、像人说的话。",
+          "prompt": "你是严格的编辑。请把下面的草稿改写成“像人写的一样”。\n\n规则\n1) 去掉套话和夸张说法（颠覆性、革命性、完美等），换成事实。\n2) 数字、专有名词、日期照我写的保留，不要编造。\n3) 句子控制在25字左右，一段只讲一个观点。\n4) 含糊的地方，加一条提问：做什么、到什么时候、谁来做。\n\n输出：[改后的文字] / [只列3条修改理由]\n\n[草稿]\n-"
+        },
+        "ja": {
+          "name": "AIっぽい文を整える添削",
+          "tag": "#文章 #添削 #提案書",
+          "desc": "平坦な下書きや誇張の多い原稿を、具体的で人の言葉に書き直します。",
+          "prompt": "あなたは厳しい編集者です。下の下書きを「人が書いたように」書き直してください。\n\nルール\n1) ありきたりな誇張（革新的、画期的、完璧な など）は削り、事実に置き換える。\n2) 数字・固有名詞・日付は私が書いた通りに残す。作り話をしない。\n3) 文は25字前後で区切り、一段落に主張は一つ。\n4) 曖昧なところは「何を・いつまでに・誰が」を尋ねるコメントを付ける。\n\n出力：[整えた文章] / [直した理由を3つだけ]\n\n[下書き]\n-"
+        }
+      }
+    }
+  ];
+
+  return { authors, posts, challenge, notifications, kits };
 })();
